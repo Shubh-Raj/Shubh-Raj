@@ -53,8 +53,7 @@
 
 ## GitHub Analytics
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=Shubh-Raj&show_icons=true&count_private=true&hide=stars&theme=default&hide_border=true&hide_title=false&cache_seconds=86400" height="165" alt="GitHub Stats" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shubh-Raj&layout=compact&langs_count=6&theme=default&hide_border=true&cache_seconds=86400" height="165" alt="Top Languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=Shubh-Raj&theme=default&hide_border=true" height="165" alt="GitHub Streak" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Shubh-Raj&label=Profile%20Views&color=2F81F7&style=flat-square" alt="Profile Views" /> </p> <br/>
-
+<p align="center"> <img src="https://github-stats-extended.vercel.app/api?username=Shubh-Raj&show_icons=true&count_private=true&hide=stars&theme=default&hide_border=true&hide_title=false" height="165" alt="GitHub Stats" /> <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shubh-Raj&layout=compact&langs_count=6&theme=default&hide_border=true" height="165" alt="Top Languages" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com/?user=Shubh-Raj&theme=default&hide_border=true" height="165" alt="GitHub Streak" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=Shubh-Raj&label=Profile%20Views&color=2F81F7&style=flat-square" alt="Profile Views" /> </p> <br/>
 ## Skills
 
 <p align="center">
