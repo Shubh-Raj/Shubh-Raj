@@ -17,6 +17,12 @@
 
 ## Work Experience
 
+**Open Source Contributor** · Accord Project &nbsp;|&nbsp; TypeScript, GitHub Actions &nbsp;|&nbsp; *Dec 2025 – Feb 2026*
+- 35+ merged PRs across 12+ repositories and contributing 1.5k+ lines of code.
+- Configured E2E testing infrastructure with Playwright, improving CI stability, and optimized existing CI workflows.
+- Migrated template sharing from query parameters to URL hash fragments.
+- Contributed to concerto, template-playground, markdown-transform etc.
+
 **Full Stack Developer** · OmniLithTech (Remote) &nbsp;|&nbsp; Next.js, Webhooks, SMTP &nbsp;|&nbsp; *Apr 2026 – Jun 2026*
 - Automated lead capture through a secured webhook integrated with MacroDroid, using a round-robin assignment algorithm to eliminate ~5 minutes of manual data entry per call.
 - Modernized appointment scheduling by integrating the Google Calendar API with SMTP for instant meeting-link generation and auto-dispatched invites, cutting coordination overhead.
@@ -26,11 +32,6 @@
 - Architected a real-time, dual-layer notification engine using Socket.IO for room-based chat and Firebase Cloud Messaging, guaranteeing delivery for alerts and messages.
 - Built a privacy-preserving virtual telephony integration with Exotel, handling asynchronous webhook callbacks for call-state tracking and real-time event logging.
 - Implemented an OTP system with master overrides and real-time SOS emergency triggers for the TMS platform.
-
-**Open Source Contributor** · Accord Project &nbsp;|&nbsp; TypeScript, GitHub Actions &nbsp;|&nbsp; *Dec 2025 – Feb 2026*
-- 35+ merged PRs across 12+ repositories.
-- Configured E2E testing infrastructure with Playwright, improving CI stability, and optimized existing CI workflows.
-- Migrated template sharing from query parameters to URL hash fragments, contributing 1,500+ lines of code.
 
 <br/>
 
