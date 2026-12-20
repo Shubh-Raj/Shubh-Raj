@@ -17,11 +17,9 @@
 
 ## Work Experience
 
-**Open Source Contributor** · Accord Project &nbsp;|&nbsp; TypeScript, GitHub Actions &nbsp;|&nbsp; *Dec 2025 – Feb 2026*
-- 35+ merged PRs across 12+ repositories and contributing 1.5k+ lines of code.
+**Open Source Contributor** · linux foundation project &nbsp;|&nbsp; TypeScript, GitHub Actions &nbsp;|&nbsp; 
 - Configured E2E testing infrastructure with Playwright, improving CI stability, and optimized existing CI workflows.
 - Migrated template sharing from query parameters to URL hash fragments.
-- Contributed to concerto, template-playground, markdown-transform etc.
 
 **Full Stack Developer** · OmniLithTech (Remote) &nbsp;|&nbsp; Next.js, Webhooks, SMTP &nbsp;|&nbsp; *Apr 2026 – Jun 2026*
 - Automated lead capture through a secured webhook integrated with MacroDroid, using a round-robin assignment algorithm to eliminate ~5 minutes of manual data entry per call.
