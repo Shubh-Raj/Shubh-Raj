@@ -1,6 +1,6 @@
 <h1 align="center">Shubh Raj</h1>
 <p align="center"><b>Software Engineer</b></p>
-<p align="center">Building real-time, scalable systems from production-deployed AI SaaS to distributed backend infrastructure</p>
+<!-- <p align="center">Building real-time, scalable systems from production-deployed AI SaaS to distributed backend infrastructure</p> -->
 <p align="center"><code>shubhraj625@gmail.com</code></p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ## Work Experience
 
-**Open Source Contributor** · linux foundation project &nbsp;|&nbsp; TypeScript, GitHub Actions &nbsp;|&nbsp; 
+**Open Source Contributor** · linux foundation project &nbsp;|&nbsp; 
 - Configured E2E testing infrastructure with Playwright, improving CI stability, and optimized existing CI workflows.
 - Migrated template sharing from query parameters to URL hash fragments.
 
